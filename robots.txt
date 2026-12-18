@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maachamundaadvertising.github.io/ma-chamunda-advertising/sitemap.xml
